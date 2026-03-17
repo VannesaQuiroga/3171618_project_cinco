@@ -1,0 +1,106 @@
+/* ===== ESTILOS GENERALES ===== */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #eef2f7, #dbe6f6);
+  color: #333;
+}
+
+/* ===== TITULOS ===== */
+
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #1e3a5f;
+}
+
+p {
+  text-align: center;
+  color: #555;
+}
+
+/* ===== GRID DE TARJETAS ===== */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+/* ===== TARJETAS ===== */
+
+.card {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+  padding: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== HEADER DE CARD ===== */
+
+.card-header {
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #0f3d91;
+}
+
+/* ===== BODY ===== */
+
+.card-body {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* ===== FOOTER ===== */
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ===== BOTONES ===== */
+
+button {
+  background: linear-gradient(135deg, #4facfe, #00c6ff);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #3c9df5, #00b4e6);
+}
+
+/* ===== SIDEBAR ===== */
+
+aside {
+  width: 220px;
+  background: white;
+  border-right: 1px solid #eee;
+  padding: 20px;
+}
+
+/* ===== LAYOUT ===== */
+
+main {
+  display: flex;
+}
+
+main > div {
+  flex: 1;
+  padding: 20px;
+}
